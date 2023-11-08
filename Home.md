@@ -1,7 +1,7 @@
 ![User - Main Page 1](https://github.com/fox3company/studio-organaizer/commit/7096fb7e794e18e61e1b0fcd82c14c089d3ab9f4#diff-ce45159be38d6c7bc8faa38935973a9a913e2ba373333681bc31827046653b99)
 ![User - Main page 2](https://github.com/fox3company/studio-organaizer/commit/7096fb7e794e18e61e1b0fcd82c14c089d3ab9f4?short_path=ce45159#diff-5dbeb867563c3ec454bb1cfc8d01ec7e74f95c33c324097d0a3ec14b014cceb1)
 ![User - PopUp:Main page 1](https://github.com/fox3company/studio-organaizer/commit/7096fb7e794e18e61e1b0fcd82c14c089d3ab9f4?short_path=ce45159#diff-9c2c42e610096b06570ec83dca0494ddc9f1bab1736d83fbd71eba21865cc7c8)
-![User - PopUp: MainPage 2](README_images/Снимок экрана 2023-11-08 в 16.05.41.png)
+![User - PopUp: MainPage 2](https://github.com/fox3company/studio-organaizer/commit/7096fb7e794e18e61e1b0fcd82c14c089d3ab9f4?short_path=ce45159#:~:text=README_images/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202023%2D11%2D08%20%D0%B2%2016.05.41.png)
 ![User - Profile](https://github.com/fox3company/studio-organaizer/commit/7096fb7e794e18e61e1b0fcd82c14c089d3ab9f4?short_path=ce45159#diff-a6725b57972ea5049ecbf49a04638e89231762d585d14acc04e63a4bbcbeb324)
 ![User - Registrations & Visits](https://github.com/fox3company/studio-organaizer/commit/7096fb7e794e18e61e1b0fcd82c14c089d3ab9f4?short_path=ce45159#diff-50c2c712e35011211a662f33b50877b8a52dd206299c7bc8b99a5777d1d0457a)
 ![User - Payments 1](https://github.com/fox3company/studio-organaizer/commit/7096fb7e794e18e61e1b0fcd82c14c089d3ab9f4?short_path=ce45159#diff-3c2eb10593c1c3912245fbfc81155719b56c66ed8d21a79d22d80a81fb7bcb7d)
